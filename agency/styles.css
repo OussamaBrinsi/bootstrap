@@ -1,0 +1,47 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f0f8ff;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero h1, .hero p {
+  text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+}
+
+.hero .btn {
+  font-weight: 700;
+}
+
+.travel-card {
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.travel-card img {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.travel-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.accordion-button {
+  font-weight: 600;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+

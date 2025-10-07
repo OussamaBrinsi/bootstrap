@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alissa Restaurant Menu</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+      <div class="container">
+        <a class="navbar-brand" href="#">Alissa Restaurant</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="hero text-center text-white d-flex align-items-center justify-content-center"
+      style="
+        background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1500&q=80')
+          center/cover no-repeat;
+      "
+    >
+      <div class="bg-dark bg-opacity-50 p-5 rounded-4">
+        <h1 class="display-4 fw-bold">Welcome to Alissa Restaurant</h1>
+        <p class="lead">Taste Tunisia’s finest traditional dishes</p>
+        <a href="#menu" class="btn btn-warning btn-lg mt-3">View Our Menu</a>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <div class="container py-5" id="menu">
+      <h1 class="text-center text-danger mb-5">Our Menu</h1>
+
+      <!-- Appetizers -->
+      <section>
+        <h2 class="text-warning border-bottom pb-2">Appetizers</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://www.thespruceeats.com/thmb/6khK_O2-y7nmL17iHz_3q4c3vNk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/brik-5b5d6d8a46e0fb00253a7dc2.jpg"
+                class="card-img-top"
+                alt="Brik à l'œuf"
+              />
+              <div class="card-body">
+                <strong>Brik à l'œuf</strong>
+                <p>
+                  Thin pastry filled with egg, tuna, and parsley, deep-fried
+                  until crispy.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://www.196flavors.com/wp-content/uploads/2017/07/mechouia-salad-1.jpg"
+                class="card-img-top"
+                alt="Mechouia Salad"
+              />
+              <div class="card-body">
+                <strong>Mechouia Salad</strong>
+                <p>
+                  Grilled peppers, tomatoes, and onions mixed with olive oil and
+                  spices, served with bread.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://i0.wp.com/www.tasteatlas.com/images/dishes/1f8bc6d4a03b41dbb526f6ee4b8b69d1.jpg"
+                class="card-img-top"
+                alt="Soup"
+              />
+              <div class="card-body">
+                <strong>Soup</strong>
+                <p>Tunisian soup with harissa and olive oil.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Courses -->
+      <section class="mt-5">
+        <h2 class="text-warning border-bottom pb-2">Main Courses</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://www.196flavors.com/wp-content/uploads/2020/06/couscous-5.jpg"
+                class="card-img-top"
+                alt="Couscous"
+              />
+              <div class="card-body">
+                <strong>Couscous</strong>
+                <p>
+                  Steamed semolina served with lamb, vegetables, and a rich,
+                  spiced tomato sauce.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://www.196flavors.com/wp-content/uploads/2020/06/ojja-merguez-1.jpg"
+                class="card-img-top"
+                alt="Ojja with Merguez"
+              />
+              <div class="card-body">
+                <strong>Ojja with Merguez</strong>
+                <p>
+                  Spicy tomato and pepper stew with eggs and Tunisian sausages,
+                  served sizzling hot.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://i0.wp.com/www.tasteatlas.com/images/dishes/4a95aa86a35c49f5b16ef39e6a0dfd71.jpg"
+                class="card-img-top"
+                alt="Nwasser"
+              />
+              <div class="card-body">
+                <strong>Nwasser</strong>
+                <p>
+                  Tunisian dish made with square-shaped handmade pasta sheets.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Desserts -->
+      <section class="mt-5">
+        <h2 class="text-warning border-bottom pb-2">Desserts</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://www.196flavors.com/wp-content/uploads/2020/06/makroud-1.jpg"
+                class="card-img-top"
+                alt="Makroud with Zazwa coffee"
+              />
+              <div class="card-body">
+                <strong>Makroud with Zazwa coffee</strong>
+                <p>
+                  Semolina pastries filled with dates or figs, fried and dipped
+                  in honey.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://i0.wp.com/www.tasteatlas.com/images/dishes/2f7731c0e8c448f7b69e18c52c01ebf1.jpg"
+                class="card-img-top"
+                alt="Zriga"
+              />
+              <div class="card-body">
+                <strong>Zriga</strong>
+                <p>
+                  Sweet and nutty sesame-based dessert, rich in flavor and
+                  Tunisian tradition.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card shadow-sm">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/f/f6/Brik_Tunisien.jpg"
+                class="card-img-top"
+                alt="Brik sucre"
+              />
+              <div class="card-body">
+                <strong>Brik sucre</strong>
+                <p>
+                  Crispy brik pastry filled with sweet almond mixture, lightly
+                  fried, finished with honey or powdered sugar.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="container py-5" id="contact">
+      <h2 class="text-center text-warning mb-4">Contact Us</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                placeholder="Your Name"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input
+                type="email"
+                class="form-control"
+                id="email"
+                placeholder="Your Email"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea
+                class="form-control"
+                id="message"
+                rows="5"
+                placeholder="Your Message"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-danger w-100">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+      <p class="mb-2">&copy; 2025 Alissa Restaurant — All Rights Reserved.</p>
+      <div>
+        <a href="#"><i class="bi bi-facebook mx-2"></i></a>
+        <a href="#"><i class="bi bi-instagram mx-2"></i></a>
+        <a href="#"><i class="bi bi-twitter-x mx-2"></i></a>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

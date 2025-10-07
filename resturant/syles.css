@@ -1,0 +1,146 @@
+
+/* Global Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fff8f3; /* warm cream color */
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 1.8rem;
+  color: #b22222 !important; /* Tunisian red */
+}
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #fff !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #f39c12 !important; /* golden hover */
+}
+
+/* Hero Section */
+.hero {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  font-family: 'Roboto', sans-serif;
+}
+
+.hero h1 {
+  font-weight: 900;
+  font-size: 3rem;
+  text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+}
+
+.hero p {
+  font-weight: 500;
+  font-size: 1.3rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero .btn {
+  background-color: #d35400; /* Tunisian orange */
+  border: none;
+  padding: 0.8rem 2rem;
+  font-weight: 700;
+  font-family: 'Roboto', sans-serif;
+}
+
+.hero .btn:hover {
+  background-color: #c0392b;
+}
+
+/* Section Headings */
+h2 {
+  color: #d35400;
+  border-bottom: 3px solid #d35400;
+  padding-bottom: 5px;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card strong {
+  color: #c0392b;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+/* Contact Form */
+form {
+  background-color: #fff5ee; /* warm background for form */
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+form label {
+  font-weight: 500;
+  color: #b22222;
+}
+
+form input,
+form textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form .btn {
+  background-color: #b22222;
+  font-weight: 700;
+}
+
+form .btn:hover {
+  background-color: #d35400;
+}
+
+/* Footer */
+footer {
+  background-color: #b22222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+
+footer a {
+  color: #f39c12;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
